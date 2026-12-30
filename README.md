@@ -1,4 +1,4 @@
-# C++ Target Backend (`targets/cpp/`)
+# C++ Transpiler for band-wagon
 
 Transpiles Python AST to modern C++ (C++17 / C++20).
 
